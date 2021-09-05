@@ -1,4 +1,4 @@
-##Starts at 2. For every 12 minutes late you have to shotgun a beverage.  30 minutes round. Put all your empties in your teams bin.
+##Starts at 2. For every 12 minutes late you have to shotgun a beverage.  30 minute round. Put all your empties in your teams bin.  Toilet in basement. Wear mask while inside
 
 # Event 1: Beersbee
 ## Must have beverage in one hand at all times.  Can with some water placed on top of pole on each side. Teams on same side alternate throwing frisbee at pole.  If throw does not hit pole (above black line) or can directly no points. If frisbee hits pole or can 1 point to shooting team. Additional point for frisbee hitting ground and/or beer can hitting ground. Receiving team tries to prevent this by catching them.   Must thrown behind pole line. Defenders cannot reach in front of pole line.  Game to 21 or after 20 min high score wins. Losers must shotgun a beverage															
