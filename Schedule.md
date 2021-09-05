@@ -14,5 +14,8 @@ Round 6	Flip Cup (best of 7) : 2 vs 3 seed
 							
 Round 7	Flip Cup (best of 7) : Winner vs 1 seed	
 						
-Round 8	all Teams - Tower Power							
+Round 8	all Teams - Tower Power	
+
+Bonus @ Justins	Elimination Boom							
+						
 									
