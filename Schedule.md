@@ -2,11 +2,11 @@
 
 Round 1 ---		   1	2	2	3	1	3  N/A  N/A		
 
-Round 2	---	   2	3	1	3			1	2
+Round 2	---	   2	3	1	3	N/A	N/A	1	2
 
-Round 3	---	   1	3			1	2	2	3
+Round 3	---	   1	3	N/A    N/A		1	2	2	3
 
-Round 4	---			   1	2	2	3	1	3
+Round 4	---	N/A  N/A		   1	2	2	3	1	3
 									
 Round 5	Bonus Round - Board of fun
 							
