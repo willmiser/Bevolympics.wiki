@@ -10,7 +10,14 @@
 # Event 4: Quarters Plus
 ## 4 Cups in center of table touching. Cup in front of you is yours (partners across).  Take turns bouncing a quarter into the cups. If you make it in any cup you give out a beverage shot (2oz) to another team's player and then place a spacer under that cup (spacers must be selected in order (1,2,3, etc). First team to 10 total spacers win.   If a person finishes their drink (made to drink 6 times) they can remove any spacer from any cup and place it back on the in play tile (must then be used in order)															
 															
-															
+# Bonus Round
+## You shall see
+
+# Flip Cup
+## Best of 7.  3oz of beverage per cup.	
+
+# Beer Tower
+## No other materials outside empty beer cans. Creation can only contact the base (provided).  Height measured to the top of the supported object														
 															
 															
 															
